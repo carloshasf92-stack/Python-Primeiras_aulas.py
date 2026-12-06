@@ -1,0 +1,7 @@
+print("Questionário!")
+nome = input("Qual o seu nome?")
+idade = input("Qual a sua idade? ")
+altura = input("Qual a sua altura? ")
+naturalidade = input("Você é natural de onde? ")
+nacionalidade = input("Sua nacionalidade é? ")
+print("Ola", nome,"!","Você mede", altura,",natural de", naturalidade,"e tem nacionalidade", nacionalidade)
